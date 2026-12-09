@@ -1,3 +1,4 @@
+![Shahd Tweeg Banner](profile-banner.png)
 
 # Hey, I'm Shahd! 👋
 
