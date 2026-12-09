@@ -1,16 +1,33 @@
-## Hi there 👋
 
-<!--
-**shahdtweeg12/shahdtweeg12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm Shahd! 👋
 
-Here are some ideas to get you started:
+### UI/UX Designer | Creative Thinker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I turn ideas into thoughtful digital experiences, 
+combining creativity with user-centered design.
+
+---
+
+### ✦ About Me
+
+- 🎨 UI/UX Designer passionate about creating meaningful experiences.
+- 💡 Interested in solving problems through design.
+- 🧩 Exploring design systems and product thinking.
+- 🌱 Always learning, experimenting, and growing.
+
+### ✦ What I Do
+
+- User Experience (UX)
+- User Interface (UI)
+- UX Research
+- Wireframing & Prototyping
+- Design Systems
+
+### ✦ Design Tools
+
+Figma · Framer · Miro · Notion
+
+### ✦ Let's Connect
+
+- LinkedIn: [Connect with me](www.linkedin.com/in/shahd-tweeg-4a84bb391)
+- Behance: [Explore my work](https://www.behance.net/shahdtweeg)
