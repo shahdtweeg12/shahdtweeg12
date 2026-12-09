@@ -1,4 +1,4 @@
-![Shahd Tweeg Banner](<profile-banner-1 (1).png>)
+![Shahd Tweeg Banner](./banner.png)
 
 # Hey, I'm Shahd! 👋
 
